@@ -1,0 +1,3 @@
+Welcome to the 4chan wiki!
+https://github.com/offseccat/4chan
+2LxkJADRLaSDvrcJj4KaxuAnq8qAjgAtEK5z1sh7ypmphkMjAZUovPwYb7jwDCNGZMFXG7AMv4PF5dsCHqfNvMaiR7LcXZp
